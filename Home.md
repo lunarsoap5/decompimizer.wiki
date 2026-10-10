@@ -1,0 +1,14 @@
+Welcome to the **Twilight Princess Randomizer Wiki**!
+
+The purpose of this wiki is to provide a central repository for all Twilight Princess Randomizer knowledge and provide more information about set up, logic, and any additional resources. Below is some information to get you started. Make sure to check out the side bar for more resources 
+
+
+## What is a Randomizer?
+A Randomizer is a mod that shuffles around the various items that you can receive in the game while also providing multiple quality of life changes that introduce a new way to play your favorite games a different way every time. To make sure that the game is still beatable, the Randomizer algorithm uses a set of data known as "logic" that tells it where it can and cannot place items during a playthrough. (For more information on this, see the "Logic" page on the side bar.)
+
+### History of the Twilight Princess Randomizer
+Development for the Twilight Princess Randomizer (or TP Randomizer) started in 2019 and featured a more lightweight architecture which included but was not limited to a basic logic framework, hard-coded settings and options and some applications that, while they may not have worked well together, were cool and interesting and we wanted people to see it. 
+
+Over time, we learned more and were able to change more. We eventually reached the point where we felt confident that we had learned enough about how the game works to build a proper randomizer (which we commonly referred to as 1.0, meaning Version 1.0 of the randomizer.). Released in 2022, Version 1.0 had many of the settings, options, and quality of life changes that were in the previous versions, but they had been re-coded, re-researched, and built in a way to work more efficiently with the randomizer program. On top of this, an external generator was created to generate seeds using a complex randomization algorithm, and numerous other options regarding item placement, excluded check locations, starting items, and even some cosmetic patches were added. Subsequent 1.X versions of the randomizer were built off of this newer framework.
+
+In 2026, modding in TP exploded (literally) with the decompilation project reaching 100%, talks of multiple PC Ports floating around, and just all around interest in TP skyrocketing, we realized that we were only harnessing a fraction of the potential that this game had and with that we started working on Version 2.0. This version which featured more advanced architectures and designs (such as directly editing game files, establishing frameworks to re-build game data from scratch, and much more) took the randomizer to new heights and ushered in a new age for the TP Randomizer. 
